@@ -4,6 +4,10 @@ date: "2026-10-11"
 description: "Segmenting solar filaments for a Kaggle challenge, and why best Dice and best PQ were different models."
 ---
 
+> **Final result.** The competition closed with 1,458 teams on the private leaderboard. Competing solo as `2026_MLrec_gr02`, I finished **369th** with a private score of **0.35**, ahead of 948 teams. The winning score was 0.42 and the median 0.33.
+
+<br/>
+
 ## The challenge
 
 This was the project work for the Machine Learning course at the University of Salerno: a Kaggle competition, [Filament Segmentation 2026](https://www.kaggle.com/competitions/filament-segmentation-2026). Given full-disc grayscale images of the Sun at $2048 \times 2048$, mark every pixel that belongs to a solar filament.
